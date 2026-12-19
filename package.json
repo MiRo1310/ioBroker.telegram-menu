@@ -37,7 +37,7 @@
     "@iobroker/testing": "^6.3.4",
     "@mui/lab": "^7.0.1-beta.25",
     "@mui/material": "^7.3.11",
-    "@tsconfig/node22": "^22.0.7",
+    "@tsconfig/node22": "^22.0.8",
     "@types/node": "^22.20.8",
     "@types/proxyquire": "^1.3.31",
     "@types/react": "^19.2.18",
