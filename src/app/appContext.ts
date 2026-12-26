@@ -36,7 +36,7 @@ export class AppContext {
         this.directoryPicture = c.directory ?? '/opt/iobroker/media/';
         this.isUserActiveCheckbox = c.userActiveCheckbox;
         this.menusWithUsers = c.usersInGroup;
-        this.textNoEntryFound = (c.textNoEntry as string | undefined) ?? 'Entry not found';
+        this.textNoEntryFound = c.textNoEntry ?? 'Entry not found';
         this.backMenuRegistry = new BackMenuRegistry(this);
         this.stateIdRegistry = new StateIdRegistry(this);
     }
