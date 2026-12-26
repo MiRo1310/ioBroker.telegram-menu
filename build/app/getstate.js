@@ -1,16 +1,16 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.getState = getState;
-const config_1 = require("../config/config");
-const parseMode_1 = require("../app/parseMode");
-const idBySelector_1 = require("../app/idBySelector");
-const action_1 = require("../app/action");
-const utils_1 = require("../lib/utils");
-const string_1 = require("../lib/string");
-const jsonTable_1 = require("../app/jsonTable");
-const telegram_1 = require("../app/telegram");
-const exchangeValue_1 = require("../lib/exchangeValue");
-const stateValueTransformer_1 = require("../app/stateValueTransformer");
+const config_1 = require("../config/config.js");
+const parseMode_1 = require("./parseMode.js");
+const idBySelector_1 = require("./idBySelector.js");
+const action_1 = require("./action.js");
+const utils_1 = require("../lib/utils.js");
+const string_1 = require("../lib/string.js");
+const jsonTable_1 = require("./jsonTable.js");
+const telegram_1 = require("./telegram.js");
+const exchangeValue_1 = require("../lib/exchangeValue.js");
+const stateValueTransformer_1 = require("./stateValueTransformer.js");
 async function getState(instance, part, userToSend, appContext) {
     const parse_mode = (0, parseMode_1.isParseModeFirstElement)(part);
     const valueArrayForCorrectOrder = [];

@@ -1,9 +1,9 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.getChart = getChart;
-const utils_1 = require("../lib/utils");
-const splitValues_1 = require("../lib/splitValues");
-const telegram_1 = require("../app/telegram");
+const utils_1 = require("../lib/utils.js");
+const splitValues_1 = require("../lib/splitValues.js");
+const telegram_1 = require("./telegram.js");
 function getChart(instance, echarts, user, appContext) {
     for (const echart of echarts) {
         const instanceOfEchart = (0, splitValues_1.getEchartsValues)(echart.preset);

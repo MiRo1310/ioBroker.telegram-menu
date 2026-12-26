@@ -2,14 +2,14 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.textModifier = exports.changeToNumber = exports.getTimeValue = void 0;
 exports.transformValueToTypeOfId = transformValueToTypeOfId;
-const utils_1 = require("../lib/utils");
+const utils_1 = require("./utils.js");
 const status_1 = require("../app/status");
-const splitValues_1 = require("../lib/splitValues");
-const string_1 = require("../lib/string");
-const config_1 = require("../config/config");
-const appUtils_1 = require("../lib/appUtils");
-const time_1 = require("../lib/time");
-const setstate_1 = require("../app/setstate");
+const splitValues_1 = require("./splitValues.js");
+const string_1 = require("./string.js");
+const config_1 = require("../config/config.js");
+const appUtils_1 = require("./appUtils.js");
+const time_1 = require("./time.js");
+const setstate_1 = require("../app/setstate.js");
 const getTimeValue = async (appContext, textToSend, optionalId) => {
     const { substring, substringExcludeSearch } = (0, string_1.decomposeText)(textToSend, config_1.config.timestamp.start, config_1.config.timestamp.end); //{time.lc,(DD MM YYYY hh:mm:ss:sss),id:'ID'}
     const { typeofTimestamp, timeString, idString } = (0, splitValues_1.getProcessTimeValues)(substringExcludeSearch);

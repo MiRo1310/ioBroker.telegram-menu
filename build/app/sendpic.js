@@ -1,11 +1,11 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.sendPic = sendPic;
-const appUtils_1 = require("../lib/appUtils");
-const string_1 = require("../lib/string");
-const utils_1 = require("../lib/utils");
-const exec_1 = require("../app/exec");
-const telegram_1 = require("../app/telegram");
+const appUtils_1 = require("../lib/appUtils.js");
+const string_1 = require("../lib/string.js");
+const utils_1 = require("../lib/utils.js");
+const exec_1 = require("./exec.js");
+const telegram_1 = require("./telegram.js");
 function sendPic(appContext, instance, part, userToSend, timeouts, timeoutKey) {
     part.sendPic?.forEach((element, index) => {
         const { id, delay, fileName } = element;

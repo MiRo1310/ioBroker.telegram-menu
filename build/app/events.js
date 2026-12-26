@@ -2,9 +2,9 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.handleEvent = exports.toBoolean = exports.getInstancesFromEventsById = exports.getInstances = void 0;
 exports.checkCondition = checkCondition;
-const subMenu_1 = require("../app/subMenu");
-const sendNav_1 = require("../app/sendNav");
-const utils_1 = require("../lib/utils");
+const subMenu_1 = require("./subMenu.js");
+const sendNav_1 = require("./sendNav.js");
+const utils_1 = require("../lib/utils.js");
 /**
  * Get all instances from the provided menus
  *

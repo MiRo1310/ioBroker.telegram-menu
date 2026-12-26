@@ -1,9 +1,9 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.adapterStartMenuSend = adapterStartMenuSend;
-const appUtils_1 = require("../lib/appUtils");
-const string_1 = require("../lib/string");
-const telegram_1 = require("../app/telegram");
+const appUtils_1 = require("../lib/appUtils.js");
+const string_1 = require("../lib/string.js");
+const telegram_1 = require("./telegram.js");
 function isUserActive(appContext, userToSend) {
     return appContext.userListWithChatID.find(user => user.chatID === userToSend.chatId && user.instance === userToSend.instance);
 }

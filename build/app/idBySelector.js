@@ -1,10 +1,10 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.idBySelector = void 0;
-const config_1 = require("../config/config");
-const exchangeValue_1 = require("../lib/exchangeValue");
-const string_1 = require("../lib/string");
-const telegram_1 = require("../app/telegram");
+const config_1 = require("../config/config.js");
+const exchangeValue_1 = require("../lib/exchangeValue.js");
+const string_1 = require("../lib/string.js");
+const telegram_1 = require("./telegram.js");
 const idBySelector = async ({ instance, selector, text, userToSend, newline, appContext, }) => {
     let text2Send = '';
     const functions = selector.replace(config_1.config.functionSelektor, '');

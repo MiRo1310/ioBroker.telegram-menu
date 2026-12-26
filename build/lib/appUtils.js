@@ -8,11 +8,11 @@ exports.isStartside = isStartside;
 exports.splitNavigation = splitNavigation;
 exports.getNewStructure = getNewStructure;
 exports.isSameType = isSameType;
-const config_1 = require("../config/config");
-const string_1 = require("../lib/string");
-const math_1 = require("../lib/math");
-const utils_1 = require("../lib/utils");
-const object_1 = require("../lib/object");
+const config_1 = require("../config/config.js");
+const string_1 = require("./string.js");
+const math_1 = require("./math.js");
+const utils_1 = require("./utils.js");
+const object_1 = require("./object.js");
 const checkOneLineValue = (text) => !text.includes(config_1.config.rowSplitter) ? `${text} ${config_1.config.rowSplitter}` : text;
 exports.checkOneLineValue = checkOneLineValue;
 /**

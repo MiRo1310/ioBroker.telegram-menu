@@ -6,8 +6,8 @@ exports.decomposeText = decomposeText;
 exports.stringReplacer = stringReplacer;
 exports.ifTruthyAddNewLine = ifTruthyAddNewLine;
 exports.isBooleanString = isBooleanString;
-const logging_1 = require("../app/logging");
-const utils_1 = require("../lib/utils");
+const logging_1 = require("../app/logging.js");
+const utils_1 = require("./utils.js");
 const jsonString = (val) => JSON.stringify(val);
 exports.jsonString = jsonString;
 function parseJSON(val, adapter) {

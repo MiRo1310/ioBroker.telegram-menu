@@ -1,8 +1,8 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.areAllCheckTelegramInstancesActive = void 0;
-const appContext_1 = require("../app/appContext");
-const string_1 = require("../lib/string");
+const appContext_1 = require("./appContext.js");
+const string_1 = require("../lib/string.js");
 const areAllCheckTelegramInstancesActive = async (appContext) => {
     await appContext.adapter.setState('info.connection', false, true);
     for (const instance of appContext.telegramInstanceList) {

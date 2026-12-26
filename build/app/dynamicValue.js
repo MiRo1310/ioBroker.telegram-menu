@@ -1,8 +1,8 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.dynamicValue = void 0;
-const string_1 = require("../lib/string");
-const telegram_1 = require("../app/telegram");
+const string_1 = require("../lib/string.js");
+const telegram_1 = require("./telegram.js");
 class DynamicValueHandler {
     dynamicValueObj = {};
     getValue = (userToSend) => this.dynamicValueObj[userToSend] ?? null;

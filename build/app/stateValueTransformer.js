@@ -1,11 +1,11 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.StateValueTransformer = void 0;
-const config_1 = require("../config/config");
-const utilities_1 = require("../lib/utilities");
-const time_1 = require("../lib/time");
-const appUtils_1 = require("../lib/appUtils");
-const string_1 = require("../lib/string");
+const config_1 = require("../config/config.js");
+const utilities_1 = require("../lib/utilities.js");
+const time_1 = require("../lib/time.js");
+const appUtils_1 = require("../lib/appUtils.js");
+const string_1 = require("../lib/string.js");
 class StateValueTransformer {
     appContext;
     text;

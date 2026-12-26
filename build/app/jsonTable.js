@@ -2,8 +2,8 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.createKeyboardFromJson = exports.lastRequestJsonButtonHistory = exports.jsonTableButtonHistory = void 0;
 exports.createTextTableFromJson = createTextTableFromJson;
-const string_1 = require("../lib/string");
-const logging_1 = require("../app/logging");
+const string_1 = require("../lib/string.js");
+const logging_1 = require("./logging.js");
 exports.jsonTableButtonHistory = {};
 class lastRequestJsonButtonHistoryClass {
     lastRequestJsonButtonHistory = [];

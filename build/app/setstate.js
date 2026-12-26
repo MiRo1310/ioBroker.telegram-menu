@@ -5,14 +5,14 @@ exports.resolveIdExpression = resolveIdExpression;
 exports.parseForeignId = parseForeignId;
 exports.buildReturnText = buildReturnText;
 exports.resolveIdReferences = resolveIdReferences;
-const config_1 = require("../config/config");
-const string_1 = require("../lib/string");
-const utilities_1 = require("../lib/utilities");
-const utils_1 = require("../lib/utils");
-const exchangeValue_1 = require("../lib/exchangeValue");
-const appUtils_1 = require("../lib/appUtils");
-const dynamicValue_1 = require("../app/dynamicValue");
-const telegram_1 = require("../app/telegram");
+const config_1 = require("../config/config.js");
+const string_1 = require("../lib/string.js");
+const utilities_1 = require("../lib/utilities.js");
+const utils_1 = require("../lib/utils.js");
+const exchangeValue_1 = require("../lib/exchangeValue.js");
+const appUtils_1 = require("../lib/appUtils.js");
+const dynamicValue_1 = require("./dynamicValue.js");
+const telegram_1 = require("./telegram.js");
 const modifiedValue = (valueFromSubmenu, value) => {
     /* istanbul ignore next -- replace branch unreachable: value is always empty when called */
     if (value.includes(config_1.config.modifiedValue)) {

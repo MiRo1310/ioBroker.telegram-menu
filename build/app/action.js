@@ -2,12 +2,12 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.getUserToSendFromUserListWithChatID = exports.adjustValueType = exports.bindingFunc = void 0;
 exports.generateActions = generateActions;
-const string_1 = require("../lib/string");
-const config_1 = require("../config/config");
-const splitValues_1 = require("../lib/splitValues");
-const math_1 = require("../lib/math");
-const telegram_1 = require("../app/telegram");
-const utils_1 = require("../lib/utils");
+const string_1 = require("../lib/string.js");
+const config_1 = require("../config/config.js");
+const splitValues_1 = require("../lib/splitValues.js");
+const math_1 = require("../lib/math.js");
+const telegram_1 = require("./telegram.js");
+const utils_1 = require("../lib/utils.js");
 const bindingFunc = async (appContext, instance, text, userToSend, parse_mode) => {
     let textToSend;
     const { substringExcludeSearch } = (0, string_1.decomposeText)(text, config_1.config.binding.start, config_1.config.binding.end);

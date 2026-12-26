@@ -1,7 +1,7 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.createDynamicSwitchMenu = createDynamicSwitchMenu;
-const utilities_1 = require("../lib/utilities");
+const utilities_1 = require("../lib/utilities.js");
 async function createDynamicSwitchMenu(appContext, calledValue, device, text) {
     const changedCalledValue = await (0, utilities_1.textModifier)(appContext, calledValue);
     const splittedArray = changedCalledValue?.replace(/"/g, '').split(':');

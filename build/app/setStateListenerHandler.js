@@ -1,10 +1,10 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.SetStateListenerHandler = void 0;
-const string_1 = require("../lib/string");
-const utils_1 = require("../lib/utils");
-const exchangeValue_1 = require("../lib/exchangeValue");
-const telegram_1 = require("../app/telegram");
+const string_1 = require("../lib/string.js");
+const utils_1 = require("../lib/utils.js");
+const exchangeValue_1 = require("../lib/exchangeValue.js");
+const telegram_1 = require("./telegram.js");
 class SetStateListenerHandler {
     appContext;
     constructor(appContext) {

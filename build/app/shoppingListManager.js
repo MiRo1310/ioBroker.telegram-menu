@@ -1,13 +1,13 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.shoppingListManager = void 0;
-const utils_1 = require("../lib/utils");
-const subscribeStates_1 = require("../app/subscribeStates");
-const setstate_1 = require("../app/setstate");
-const telegram_1 = require("../app/telegram");
-const messageIds_1 = require("../app/messageIds");
-const string_1 = require("../lib/string");
-const jsonTable_1 = require("../app/jsonTable");
+const utils_1 = require("../lib/utils.js");
+const subscribeStates_1 = require("./subscribeStates.js");
+const setstate_1 = require("./setstate.js");
+const telegram_1 = require("./telegram.js");
+const messageIds_1 = require("./messageIds.js");
+const string_1 = require("../lib/string.js");
+const jsonTable_1 = require("./jsonTable.js");
 class ShoppingListManager {
     objData = {};
     isSubscribed = false;
