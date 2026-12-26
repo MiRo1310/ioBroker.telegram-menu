@@ -1,7 +1,7 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.StateIdRegistry = void 0;
-const subscribeStates_1 = require("../app/subscribeStates");
+const subscribeStates_1 = require("./subscribeStates.js");
 class StateIdRegistry {
     appContext;
     stateIdRegistry = [];

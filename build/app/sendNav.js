@@ -1,8 +1,8 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.sendNav = sendNav;
-const utilities_1 = require("../lib/utilities");
-const telegram_1 = require("../app/telegram");
+const utilities_1 = require("../lib/utilities.js");
+const telegram_1 = require("./telegram.js");
 async function sendNav(appContext, instance, part, userToSend) {
     if (userToSend && part) {
         const { nav: keyboard, text, parse_mode } = part;

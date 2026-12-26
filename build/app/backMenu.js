@@ -1,9 +1,9 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.BackMenuRegistry = void 0;
-const config_1 = require("../config/config");
-const utilities_1 = require("../lib/utilities");
-const string_1 = require("../lib/string");
+const config_1 = require("../config/config.js");
+const utilities_1 = require("../lib/utilities.js");
+const string_1 = require("../lib/string.js");
 class BackMenuRegistry {
     appContext;
     backMenu = {};

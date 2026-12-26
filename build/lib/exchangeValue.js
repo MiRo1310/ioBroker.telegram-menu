@@ -4,8 +4,8 @@ exports.exchangeValue = void 0;
 exports.extractNoValueMarker = extractNoValueMarker;
 exports.exchangePlaceholderWithValue = exchangePlaceholderWithValue;
 exports.getPlaceholderValue = getPlaceholderValue;
-const string_1 = require("../lib/string");
-const config_1 = require("../config/config");
+const string_1 = require("./string.js");
+const config_1 = require("../config/config.js");
 function extractNoValueMarker(textToSend) {
     return {
         insertValue: !textToSend.includes('{novalue}'),

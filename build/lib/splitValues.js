@@ -3,8 +3,8 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.getEchartsValues = exports.getSubmenuNumberValues = exports.getMenuValues = void 0;
 exports.getProcessTimeValues = getProcessTimeValues;
 exports.getBindingValues = getBindingValues;
-const appUtils_1 = require("../lib/appUtils");
-const string_1 = require("../lib/string");
+const appUtils_1 = require("./appUtils.js");
+const string_1 = require("./string.js");
 const getMenuValues = (str) => {
     const splitText = str.split(':');
     return { cbData: splitText[1], menuToHandle: splitText[2], val: splitText[3] };

@@ -1,9 +1,9 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.deleteMessageIds = exports.saveMessageIds = exports.messageIdManager = void 0;
-const string_1 = require("../lib/string");
-const utils_1 = require("../lib/utils");
-const botAction_1 = require("../app/botAction");
+const string_1 = require("../lib/string.js");
+const utils_1 = require("../lib/utils.js");
+const botAction_1 = require("./botAction.js");
 class MessageIdManager {
     isDeleting = false;
     async saveMessageIds(adapter, state, instanceTelegram) {

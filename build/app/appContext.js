@@ -1,8 +1,8 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.AppContext = void 0;
-const backMenu_1 = require("../app/backMenu");
-const stateIdRegistry_1 = require("../app/stateIdRegistry");
+const backMenu_1 = require("./backMenu.js");
+const stateIdRegistry_1 = require("./stateIdRegistry.js");
 class AppContext {
     adapter;
     checkboxNoEntryFound;

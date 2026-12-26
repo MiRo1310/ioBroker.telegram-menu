@@ -7,9 +7,9 @@ exports.httpRequest = httpRequest;
 const axios_1 = __importDefault(require("axios"));
 const node_path_1 = __importDefault(require("node:path"));
 const node_fs_1 = __importDefault(require("node:fs"));
-const utils_1 = require("../lib/utils");
-const telegram_1 = require("../app/telegram");
-const logging_1 = require("../app/logging");
+const utils_1 = require("../lib/utils.js");
+const telegram_1 = require("./telegram.js");
+const logging_1 = require("./logging.js");
 async function httpRequest(appContext, instance, parts, userToSend) {
     if (!parts.httpRequest?.length) {
         return false;

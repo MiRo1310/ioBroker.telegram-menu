@@ -4,7 +4,7 @@ exports.integrateTimeIntoText = exports.toLocaleDate = void 0;
 exports.extractTimeValues = extractTimeValues;
 exports.getTimeWithPad = getTimeWithPad;
 const config_1 = require("../config/config");
-const string_1 = require("../lib/string");
+const string_1 = require("./string.js");
 /**
  * Convert timestamp to local date string
  *
