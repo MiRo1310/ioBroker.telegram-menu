@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "telegram-menu",
-    "version": "4.2.3",
+    "version": "4.2.4",
     "news": {
+      "4.2.4": {
+        "en": "CHORE: Update dependencies",
+        "de": "CHORE: Abhängigkeiten ändern",
+        "ru": "CHORE: обновление зависимостей",
+        "pt": "CHORE: Atualizar dependências",
+        "nl": "KARWEI: Afhankelijkheden bijwerken",
+        "fr": "CORVÉE : Mettre à jour les dépendances",
+        "it": "ORE: Aggiorna dipendenze",
+        "es": "TAREA: Actualizar dependencias",
+        "pl": "CHORE: Zaktualizuj zależności",
+        "uk": "CHORE: Оновлення залежностей",
+        "zh-cn": "琐事：更新依赖关系"
+      },
       "4.2.3": {
         "en": "FIX: #575 Submenu cannot set 0 as value",
         "de": "BEHOBEN: #575 Untermenü kann nicht 0 als Wert festlegen",
@@ -80,19 +93,6 @@
         "pl": "FIX: # 510 Błąd w tabeli json textTable i tabeli przycisków, zmienione wejście proszę sprawdzić dokumentację\nPraca: # 482 Uaktualnianie zależności\nFIX: Błędy zgłaszane przez wartownika",
         "uk": "FIX: #510 Помилка в джсон таблиці текстуТабний і кнопковий столик, змінений вхід, будь ласка, перевірте документацію\nХор: #482 Оновлення залежностей\nFIX: Помилки, які повідомляються відправником",
         "zh-cn": "FIX: # 510 json 表格文本表和按钮表出错, 输入已更改, 请检查文档\n任务 : # 482 更新依赖性\nFIX:哨兵报告的错误"
-      },
-      "4.0.0": {
-        "en": "FEAT: #478 Return text with more than 1 id\nFEAT: #476 Add math to setstate\nFIX: Errors reported by sentry",
-        "de": "FEAT: #478 Text mit mehr als 1 id\nFEAT: #476 Add math to setstate\nFIX: Fehler, die von sentry gemeldet werden",
-        "ru": "#478 Возврат текста с более чем 1 идентификатором\n#476 Добавить математику в состояние\nFIX: Ошибки, о которых сообщил часовой",
-        "pt": "FEAT: # 478 Devolver texto com mais de 1 id\nFEAT: # 476 Adicionar matemática ao setstate\nFIX: Erros relatados pelo sentinela",
-        "nl": "FEAT: #478 Tekst met meer dan 1 id teruggeven\nFEAT: #476 Wiskunde toevoegen aan setstate\nFIX: Fouten gemeld door de wachtdienst",
-        "fr": "FEU: #478 Retourner le texte avec plus de 1 id\nFAT: #476 Ajouter les maths à définir\nFIX : Erreurs signalées par sentinelle",
-        "it": "FEAT: #478 Testo di ritorno con più di 1 id\nFEAT: #476 Aggiungi matematica per impostarestate\nFIX: Errori segnalati dalla sentinella",
-        "es": "FEAT: #478 Volver texto con más de 1 id\nFEAT: #476 Add math to setstate\nFIX: Errores reportados por centinela",
-        "pl": "FEAT: # 478 Powrót tekstu z więcej niż 1 id\nFEAT: # 476 Dodaj matematykę do setstate\nFIX: Błędy zgłaszane przez wartownika",
-        "uk": "FEAT: #478 Повернути текст з більш ніж 1 id\nFEAT: #476 Додати математику для setstate\nFIX: Помилки, які повідомляються відправником",
-        "zh-cn": "FEAT: # 478 带1 id 以上的返回文本\nFEAT: # 476 添加数学到设置状态\nFIX:哨兵报告的错误"
       }
     },
     "titleLang": {

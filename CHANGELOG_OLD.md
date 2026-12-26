@@ -1,4 +1,9 @@
 # Older changes
+## 4.1.1 (2026-04-19)
+
+- FEAT: Add Unit tests
+- FIX: SetDynamicValue does not send return text
+
 ## 4.1.0 (2026-04-12)
 
 - FIX: #510 Error in json table textTable and button table, input changed please check the documentation
