@@ -6,11 +6,10 @@
         "checkJs": false,
         "noEmit": false,
         "declaration": false,
-        "baseUrl": ".",
         "paths": {
-            "@components/*": ["admin/src/components/*"],
-            "@/*": ["admin/src/*"],
-            "@backend/*": ["src/*"]
+            "@components/*": ["./admin/src/components/*"],
+            "@/*": ["./admin/src/*"],
+            "@backend/*": ["./src/*"]
         },
         "outDir": "./build/",
         "rootDir": "src"

@@ -3,10 +3,11 @@
     "compilerOptions": {
         "noEmit": false,
         "outDir": "./build",
+        "rootDir": "..",
         "sourceMap": true,
         "sourceRoot": "./src",
         "noImplicitAny": false,
-        "lib": ["es2018", "DOM"],
+        "lib": ["ESNext", "DOM"],
         "jsx": "react",
         "removeComments": true
     },
