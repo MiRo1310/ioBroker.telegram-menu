@@ -64,7 +64,7 @@ You can create different groups with separate menus, and then assign users to th
 
 MIT License
 
-Copyright (c) 2023-2026 MiRo1310 <michael.roling@gmx.de>
+Copyright (c) 2023-2027 MiRo1310 <michael.roling@gmx.de>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
